@@ -5,6 +5,8 @@ VisualStudioVersion = 25.0.1706.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tumakov", "Tumakov\Tumakov.csproj", "{A6B78C9F-B618-41A5-81A6-E1D227E1E22C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fail07", "fail07\fail07.csproj", "{84A3C8EE-10B3-4D6A-9367-EB2EE7F8ACED}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{A6B78C9F-B618-41A5-81A6-E1D227E1E22C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A6B78C9F-B618-41A5-81A6-E1D227E1E22C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A6B78C9F-B618-41A5-81A6-E1D227E1E22C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84A3C8EE-10B3-4D6A-9367-EB2EE7F8ACED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84A3C8EE-10B3-4D6A-9367-EB2EE7F8ACED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84A3C8EE-10B3-4D6A-9367-EB2EE7F8ACED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84A3C8EE-10B3-4D6A-9367-EB2EE7F8ACED}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

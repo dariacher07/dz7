@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Condition=" '$(EnableDefaultCompileItems)' == 'true' " Update="enumTypesOfWork.cs">
+      <Generator>RazorTemplatePreprocessor</Generator>
+      <DependentUpon>..\Tumakov\enumTypesOfWork.cs</DependentUpon>
+      <LastGenOutput>enumTypesOfWork.cs</LastGenOutput>
+    </Compile>
+    <Compile Condition=" '$(EnableDefaultCompileItems)' == 'true' " Update="Hierarchyl.cs">
+      <Generator>RazorTemplatePreprocessor</Generator>
+      <DependentUpon>..\Tumakov\Hierarchyl.cs</DependentUpon>
+      <LastGenOutput>Hierarchyl.cs</LastGenOutput>
+    </Compile>
+  </ItemGroup>
+</Project>

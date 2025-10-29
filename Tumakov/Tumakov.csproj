@@ -7,4 +7,40 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Content Remove="dz1.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="dz1.txt" />
+    <None Remove="dz2.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="dz1.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="dz2.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="qwe.cs">
+      <Generator>RazorTemplatePreprocessor</Generator>
+      <DependentUpon>qwe.cs</DependentUpon>
+      <LastGenOutput>qwe.cs</LastGenOutput>
+    </Compile>
+    <Compile Update="SystemIFormattable.cs">
+      <DependentUpon>SystemIFormattable.cs</DependentUpon>
+      <LastGenOutput>SystemIFormattable.cs</LastGenOutput>
+    </Compile>
+    <Compile Update="classSong.cs">
+      <Generator>RazorTemplatePreprocessor</Generator>
+      <DependentUpon>classSong.cs</DependentUpon>
+      <LastGenOutput>classSong.cs</LastGenOutput>
+    </Compile>
+    <Compile Update="TypesOfWorks.cs">
+      <Generator>RazorTemplatePreprocessor</Generator>
+      <DependentUpon>TypesOfWorks.cs</DependentUpon>
+      <LastGenOutput>TypesOfWorks.cs</LastGenOutput>
+    </Compile>
+  </ItemGroup>
 </Project>
